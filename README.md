@@ -10,13 +10,12 @@ Banana Run is a free Android arcade runner developed by LebGames.
 
 ## Game features
 
-- Nine playable heroes
-- Five themed worlds: Playground, Ninja, Scout, Nurse and Guard
-- Hoverboards and special equipment
-- Custom levels with Level Factory
-- Friend challenges
-- Optional rewarded ads only
-- No forced ads
+- Interactive obstacles you navigate by switching lanes, jumping and sliding
+- Distinct worlds, including Playground, Ninja, Scout, Nurse and Guard
+- Playable heroes, hoverboards and other equipment
+- Custom courses you can build and test in Level Factory
+- Challenges for friends on custom courses
+- Optional rewarded ads with no forced ads
 
 ## Website maintenance
 
